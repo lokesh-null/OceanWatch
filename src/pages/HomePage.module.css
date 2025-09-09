@@ -1,0 +1,66 @@
+.homeLayout {
+  display: grid;
+  grid-template-columns: 1fr 320px; /* Only two columns now */
+  gap: 2rem;
+  height: 100%;
+}
+
+.rightSidebar {
+  position: sticky;
+  top: 0;
+  height: calc(100vh - 2rem);
+}
+
+.mainFeed {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.homeGrid {
+  display: grid;
+  grid-template-columns: 250px 1fr 320px;
+  gap: 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.leftSidebar, .rightSidebar {
+  position: sticky;
+  top: 1rem;
+  height: calc(100vh - 2rem);
+}
+
+.mainFeed {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.loadingMessage {
+  padding: 2rem;
+  text-align: center;
+  font-size: 1.2rem;
+  color: var(--color-text-secondary);
+  background-color: var(--color-card-bg);
+  border-radius: 12px;
+}
+
+@media (max-width: 1200px) {
+  .homeGrid {
+    grid-template-columns: 220px 1fr;
+  }
+  .rightSidebar {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .homeGrid {
+    grid-template-columns: 1fr;
+    padding: 0;
+  }
+  .leftSidebar {
+    display: none;
+  }
+}

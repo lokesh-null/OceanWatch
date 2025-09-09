@@ -1,0 +1,144 @@
+/* src/pages/MyWorkPage.module.css (New & Improved Design) */
+
+.pageContainer {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1rem;
+  animation: pageFadeIn 0.6s ease-out forwards;
+}
+
+@keyframes pageFadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 1.8rem; /* Larger font size for the title */
+  color: var(--text-primary);
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 1.5rem;
+}
+
+.header h1 {
+  margin: 0;
+  font-weight: 700;
+}
+
+/* Redesigned filter bar for a modern "segmented control" feel */
+.filterGroup {
+  display: inline-flex; /* Changed for tighter fit */
+  gap: 0.5rem;
+  margin-bottom: 2.5rem;
+  background-color: var(--color-input-bg);
+  padding: 0.5rem;
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
+}
+
+.filterGroup button {
+  background: transparent; /* No background by default */
+  border: none;
+  color: var(--text-secondary);
+  padding: 0.75rem 1.5rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.filterGroup button:hover {
+  color: var(--text-primary);
+}
+
+/* Active filter button has a solid, distinct look */
+.filterGroup .activeFilter {
+  background-color: var(--color-button-primary);
+  color: white;
+  box-shadow: 0 4px 15px rgba(0, 123, 255, 0.2);
+}
+
+.taskList {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+/* Redesigned task item card */
+.taskItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  background-color: var(--color-card-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-left: 5px solid transparent; /* Placeholder for status color */
+}
+
+.taskItem:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.taskInfo h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.taskInfo p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+}
+
+/* Redesigned status as a "badge" or "tag" */
+.taskStatus {
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.statusNew {
+  background-color: rgba(59, 130, 246, 0.15);
+  color: #60a5fa;
+  border-left-color: #60a5fa;
+}
+
+.statusPending {
+  background-color: rgba(245, 158, 11, 0.15);
+  color: #fcd34d;
+  border-left-color: #fcd34d;
+}
+
+.statusFinished {
+  background-color: rgba(16, 185, 129, 0.15);
+  color: #4ade80;
+  border-left-color: #4ade80;
+}
+
+/* We can now use the border-left color on the main task item */
+.taskItem.statusNew { border-left-color: #60a5fa; }
+.taskItem.statusPending { border-left-color: #fcd34d; }
+.taskItem.statusFinished { border-left-color: #4ade80; }
+
+/* Improved "empty state" message */
+.noTasks {
+    text-align: center;
+    padding: 3rem 2rem;
+    color: var(--text-secondary);
+    background-color: var(--color-card-bg);
+    border: 1px dashed var(--color-border);
+    border-radius: 12px;
+    font-size: 1.1rem;
+}

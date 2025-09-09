@@ -1,0 +1,168 @@
+/* src/pages/ProfilePage.module.css (Professional Redesign) */
+.pageContainer {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 1rem;
+  animation: pageFadeIn 0.6s ease-out forwards;
+}
+
+@keyframes pageFadeIn { /* Keeping this from previous step */ }
+
+.profileGrid {
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+.profileIdentityCard {
+  background: linear-gradient(145deg, #2d3748, #1a202c);
+  border-radius: 16px;
+  padding: 2.5rem 2rem;
+  border: 1px solid var(--border-color);
+  text-align: center;
+  position: sticky;
+  top: 7rem; /* Sticks as you scroll */
+}
+
+.avatarGlow {
+  margin: 0 auto 1rem auto;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  padding: 6px;
+  background: linear-gradient(45deg, var(--button-primary), #4ade80);
+  box-shadow: 0 0 20px rgba(0, 123, 255, 0.3);
+}
+.avatar {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #1a202c;
+}
+
+.name {
+  margin: 1rem 0 0.25rem 0;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+.role {
+  margin: 0;
+  font-size: 1rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: rgba(74, 222, 128, 0.1);
+  color: #4ade80;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  margin-top: 1rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.statusIndicator {
+  width: 8px;
+  height: 8px;
+  background-color: #4ade80;
+  border-radius: 50%;
+}
+
+.profileActions {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.actionButton {
+  background-color: var(--input-bg);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-color);
+  padding: 0.75rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: all 0.2s ease;
+}
+.actionButton:hover {
+  background-color: var(--button-primary);
+  color: white;
+  border-color: var(--button-primary);
+}
+
+.detailsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+.statCard {
+  background-color: var(--card-background);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 1.5rem;
+  text-align: center;
+}
+.statIcon {
+  font-size: 1.5rem;
+  color: var(--button-primary);
+  margin-bottom: 0.75rem;
+}
+.statValue {
+  display: block;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+.statLabel {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.activityCard {
+  background-color: var(--card-background);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+.activityCard h3 {
+  margin: 0 0 1rem 0;
+  font-size: 1.2rem;
+  color: var(--text-primary);
+}
+.activityList { list-style: none; padding: 0; margin: 0; }
+.activityItem {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--border-color);
+}
+.activityItem:last-child { border-bottom: none; padding-bottom: 0; }
+.activityItem:first-child { padding-top: 0; }
+.activityIcon { font-size: 1.2rem; color: var(--text-secondary); }
+.activityText p { margin: 0; font-weight: 500; }
+.activityText span { font-size: 0.8rem; color: var(--text-secondary); }
+
+/* ADD THIS to ProfilePage.module.css */
+.message {
+  text-align: center;
+  font-size: 1.2rem;
+  padding: 4rem;
+  color: var(--text-secondary);
+  max-width: 1200px;
+  margin: 2rem auto;
+}

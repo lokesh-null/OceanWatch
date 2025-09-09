@@ -1,0 +1,22 @@
+.mainLayout {
+  display: grid;
+  --sidebar-width: 250px;
+  grid-template-columns: var(--sidebar-width) 1fr;
+  transition: grid-template-columns 0.3s ease;
+}
+
+.mainLayout.collapsed {
+  --sidebar-width: 80px;
+}
+
+.sidebarContainer {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+}
+
+.contentContainer {
+  padding: 1rem 2rem;
+  overflow-y: auto;
+  height: 100vh;
+}

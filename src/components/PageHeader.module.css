@@ -1,0 +1,55 @@
+/* src/components/PageHeader.module.css */
+.headerContainer {
+  position: relative;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 1.5rem;
+}
+
+.backButton {
+  position: absolute;
+  top: -10px;
+  left: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: none;
+  border: none;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.backButton:hover {
+  color: var(--text-primary);
+}
+
+.titleGroup {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 1.8rem;
+  color: var(--text-primary);
+  padding-top: 1.5rem; /* Make space for the back button */
+}
+
+.titleGroup .icon {
+  font-size: 2rem;
+  color: var(--button-primary);
+}
+
+.titleGroup h1 {
+  margin: 0;
+  font-weight: 700;
+  font-size: 2.2rem;
+}
+
+.subtitle {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  margin: 0.5rem 0 0 0;
+  padding-left: 3.5rem; /* Align with title text */
+}

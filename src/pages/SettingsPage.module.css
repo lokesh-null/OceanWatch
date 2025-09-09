@@ -1,0 +1,66 @@
+/* src/pages/SettingsPage.module.css (Professional Redesign) */
+.pageContainer {
+  max-width: 1100px;
+  margin: 2rem auto;
+  padding: 1rem;
+  animation: pageFadeIn 0.6s ease-out forwards;
+}
+@keyframes pageFadeIn { /* Keeping this from previous step */ }
+
+.settingsLayout {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  gap: 2rem;
+  background-color: var(--card-background);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  padding: 1rem;
+  min-height: 60vh;
+}
+
+.settingsNav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  border-right: 1px solid var(--border-color);
+  padding-right: 1rem;
+}
+
+.settingsNav button {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  color: var(--text-secondary);
+  padding: 0.8rem 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.settingsNav button:hover {
+  background-color: var(--input-bg);
+  color: var(--text-primary);
+}
+.settingsNav .activeTab {
+  background-color: var(--button-primary);
+  color: white;
+  box-shadow: 0 4px 15px rgba(0, 123, 255, 0.2);
+}
+
+.settingsContent {
+  padding: 1rem 2rem;
+}
+.settingsContent h3 {
+  font-size: 1.5rem;
+  margin: 0 0 0.5rem 0;
+  color: var(--text-primary);
+}
+.settingsContent p {
+  color: var(--text-secondary);
+  margin-top: 0;
+}

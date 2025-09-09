@@ -1,0 +1,58 @@
+/* src/index.css */
+
+/* Base styles for the light theme */
+:root {
+  --color-bg-primary: #f0f2f5;
+  --color-card-bg: #ffffff;
+  --color-border: #dbdbdb;
+  --color-text-primary: #262626;
+  --color-text-secondary: #737373;
+  --color-button-primary: #0095f6;
+  --color-button-primary-hover: #0077c5;
+  --color-link: #00376b;
+  --color-input-bg: #fafafa;
+  --color-gradient-start: #ffffff; /* Not used directly in Login but good to have */
+  --color-gradient-end: #ffffff;   /* Not used directly in Login but good to have */
+}
+
+/* Dark theme overrides - these are the ones we'll use for the sleek look */
+html.dark {
+  --color-bg-primary: #121212; /* Very dark background */
+  --color-card-bg: #1e1e1e; /* Darker card background */
+  --color-border: #363636;
+  --color-text-primary: #e0e0e0; /* Light text for dark background */
+  --color-text-secondary: #a0a0a0;
+  --color-button-primary: #007bff; /* Bright blue for contrast */
+  --color-button-primary-hover: #0056b3;
+  --color-link: #4da6ff; /* Lighter link for dark background */
+  --color-input-bg: #2d2d2d;
+  --color-gradient-start: #0f172a; /* Darker, sleek gradient start */
+  --color-gradient-end: #1e293b;   /* Darker, sleek gradient end */
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  
+  /* Apply global variables */
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease; /* Smooth theme transition */
+}
+
+/* ADD THIS TO THE END of src/index.css */
+@keyframes pageFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* We can create a utility class to apply this */
+.page-fade-in {
+  animation: pageFadeIn 0.6s ease-out forwards;
+}
