@@ -1,0 +1,62 @@
+# ─── OceanWatch Full Stack Docker Compose ───
+version: "3.9"
+
+services:
+  # ── PostgreSQL + PostGIS ────────────────────────────────────────────
+  postgres:
+    image: postgis/postgis:16-3.4
+    container_name: oceanwatch_db
+    environment:
+      POSTGRES_DB: oceanwatch_db
+      POSTGRES_USER: oceanwatch
+      POSTGRES_PASSWORD: oceanwatch_secret
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U oceanwatch -d oceanwatch_db"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # ── Redis ───────────────────────────────────────────────────────────
+  redis:
+    image: redis:7-alpine
+    container_name: oceanwatch_redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # ── FastAPI Backend ─────────────────────────────────────────────────
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: oceanwatch_backend
+    environment:
+      DATABASE_URL: postgresql+asyncpg://oceanwatch:oceanwatch_secret@postgres:5432/oceanwatch_db
+      DATABASE_URL_SYNC: postgresql://oceanwatch:oceanwatch_secret@postgres:5432/oceanwatch_db
+      REDIS_URL: redis://redis:6379/0
+      ENVIRONMENT: production
+      DEBUG: "false"
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    volumes:
+      - media_uploads:/app/media_uploads
+
+volumes:
+  postgres_data:
+  redis_data:
+  media_uploads:
