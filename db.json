@@ -1,0 +1,167 @@
+{
+  "alerts": [
+    {
+      "id": "A-001",
+      "title": "CRITICAL: Unidentified Chemical Drum Washed Ashore",
+      "severity": "critical",
+      "timestamp": "2025-09-07T15:30:00Z",
+      "details": "A 55-gallon drum with unknown chemical markings has been located at Besant Nagar Beach. Public access restricted. Hazmat team dispatched.",
+      "location": "12.9151° N, 80.2595° E"
+    },
+    {
+      "id": "A-002",
+      "title": "High Severity Algae Bloom Detected",
+      "severity": "high",
+      "timestamp": "2025-09-07T11:00:00Z",
+      "details": "Satellite imagery confirms a significant and potentially toxic algae bloom forming 5km off the coast of Ennore. Fishing advisory issued.",
+      "location": "13.2023° N, 80.3297° E"
+    },
+    {
+      "id": "A-003",
+      "title": "Moderate Debris Field Warning",
+      "severity": "moderate",
+      "timestamp": "2025-09-06T18:45:00Z",
+      "details": "A large field of floating debris from a capsized vessel is drifting south. Poses a moderate risk to small craft navigation.",
+      "location": "13.1143° N, 80.3245° E"
+    }
+  ],
+  "responses": [
+    {
+      "id": "R-101",
+      "reportTitle": "Unidentified Chemical Drum",
+      "forwardedTo": "Hazmat Unit Alpha",
+      "timestamp": "2025-09-07T15:35:00Z",
+      "status": "resolved"
+    },
+    {
+      "id": "R-102",
+      "reportTitle": "High Severity Algae Bloom",
+      "forwardedTo": "Marine Biology Dept.",
+      "timestamp": "2025-09-07T11:10:00Z",
+      "status": "on-site"
+    },
+    {
+      "id": "R-103",
+      "reportTitle": "Moderate Debris Field",
+      "forwardedTo": "Marine Patrol Unit 3",
+      "timestamp": "2025-09-06T19:00:00Z",
+      "status": "dispatched"
+    }
+  ],
+  "precautions": [
+    {
+      "id": "P-1",
+      "hazardType": "Oil Spills",
+      "guidelines": [
+        "Immediately report the spill to the coastal authority with the precise location.",
+        "Avoid all contact with the water and contaminated shoreline.",
+        "Do not attempt to rescue wildlife by yourself; report affected animals to officials.",
+        "Keep boats and vessels away from the spill area to avoid spreading the contaminant."
+      ]
+    },
+    {
+      "id": "P-2",
+      "hazardType": "Harmful Algae Blooms (Red Tides)",
+      "guidelines": [
+        "Check local advisories before swimming, fishing, or boating.",
+        "Do not eat fish or shellfish from areas affected by a red tide.",
+        "Keep pets away from the water and from eating dead fish washed ashore.",
+        "If you experience respiratory irritation, leave the area immediately."
+      ]
+    },
+    {
+      "id": "P-3",
+      "hazardType": "Marine Debris",
+      "guidelines": [
+        "Report large debris fields that pose a navigational hazard.",
+        "Participate in local beach clean-up events.",
+        "Do not touch or handle potentially hazardous materials (e.g., chemical containers).",
+        "Secure all items on your vessel to prevent them from being lost at sea."
+      ]
+    }
+  ],
+  "reports": [
+    {
+      "id": 1,
+      "username": "MarineWatcher_12",
+      "avatarUrl": "",
+      "imageUrl": "/images/placeholder-hazard.jpg",
+      "description": "Large debris field spotted near the northern channel. Potential navigation hazard for smaller vessels.",
+      "location": "13.0827° N, 80.2707° E - Chennai Port"
+    },
+    {
+      "id": 2,
+      "username": "CoastalGuardian_7",
+      "avatarUrl": "",
+      "imageUrl": "/images/placeholder-hazard.jpg",
+      "description": "Unusual reddish-brown discoloration in the water, suspecting an algae bloom. Covers an area of approx. 5 sq km.",
+      "location": "12.8398° N, 80.2454° E - Kovalam Beach"
+    },
+    {
+      "id": 3,
+      "username": "EcoWarrior_Suji",
+      "avatarUrl": "",
+      "imageUrl": "/images/placeholder-hazard.jpg",
+      "description": "Reports of several dead fish washing ashore. Possible water contamination. Requesting immediate water sample analysis.",
+      "location": "12.9151° N, 80.2595° E - Elliot's Beach"
+    }
+  ],
+  "my_work_reports": [
+    {
+      "id": 201,
+      "title": "Investigate Debris Field",
+      "assignedBy": "System",
+      "dateAssigned": "2025-09-06",
+      "status": "new"
+    },
+    {
+      "id": 202,
+      "title": "Analyze Water Samples for Contamination",
+      "assignedBy": "HQ",
+      "dateAssigned": "2025-09-05",
+      "status": "pending"
+    },
+    {
+      "id": 203,
+      "title": "Verify Algae Bloom Report #2",
+      "assignedBy": "System",
+      "dateAssigned": "2025-09-05",
+      "status": "pending"
+    },
+    {
+      "id": 204,
+      "title": "Coordinate Cleanup Crew for Minor Slick",
+      "assignedBy": "HQ",
+      "dateAssigned": "2025-09-02",
+      "status": "finished"
+    },
+    {
+      "id": 205,
+      "title": "Deploy Buoy for Current Monitoring",
+      "assignedBy": "HQ",
+      "dateAssigned": "2025-08-30",
+      "status": "finished"
+    },
+    {
+      "id": 206,
+      "title": "New Report: Unidentified Substance",
+      "assignedBy": "System",
+      "dateAssigned": "2025-09-07",
+      "status": "new"
+    }
+  ],
+    "profile": {
+    "name": "Dr. Aruna Sharma",
+    "role": "Lead Marine Biologist",
+    "department": "Coastal Monitoring Division",
+    "email": "aruna.sharma@coastalauth.gov.in",
+    "phone": "+91-44-2491-XXXX",
+    "office": "National Institute of Ocean Technology, Chennai",
+    "avatarUrl": "/images/profile-avatar.jpg",
+    "stats": {
+      "reportsFiled": 38,
+      "reportsValidated": 127,
+      "activeTasks": 5
+    }
+  }
+}

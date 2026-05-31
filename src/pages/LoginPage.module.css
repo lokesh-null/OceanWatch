@@ -1,0 +1,167 @@
+.pageWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.contentWrapper {
+  max-width: 380px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.loginCard, .signupCard {
+  background-color: var(--color-card-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.logoContainer {
+  margin-bottom: 2rem;
+}
+
+.logo {
+  height: 90px;
+  width: auto;
+  object-fit: contain;
+}
+
+.form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 1.5rem;
+}
+
+.inputGroup {
+  position: relative;
+}
+
+.inputIcon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--color-text-secondary);
+  font-size: 15px;
+}
+
+.inputField {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 14px 14px 14px 44px;
+  background-color: var(--color-input-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  font-size: 15px;
+  color: var(--color-text-primary);
+}
+
+.inputField:focus {
+  outline: none;
+  border-color: var(--color-button-primary);
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.2);
+}
+
+.loginButton {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--color-button-primary);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  margin-top: 1.5rem;
+}
+
+.loginButton:hover {
+  background-color: var(--color-button-primary-hover);
+  transform: translateY(-2px);
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  margin: 2rem 0;
+}
+
+.dividerLine {
+  flex-grow: 1;
+  height: 1px;
+  background-color: var(--color-border);
+}
+
+.dividerText {
+  color: var(--color-text-secondary);
+  font-weight: 600;
+  font-size: 14px;
+  padding: 0 1.25rem;
+}
+
+.googleButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--color-link);
+  padding: 0;
+  margin-bottom: 1.5rem;
+}
+
+.googleIcon {
+  font-size: 20px;
+  margin-right: 10px;
+}
+
+.forgotPassword {
+  color: var(--color-link);
+  font-size: 13px;
+  text-decoration: none;
+  margin-top: 1rem;
+}
+
+.signupCard {
+  padding: 2rem;
+  font-size: 15px;
+  text-align: center;
+  color: var(--color-text-primary);
+}
+
+.signupLink {
+  color: var(--color-button-primary);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.footerLinks {
+  display: flex;
+  justify-content: center;
+  gap: 1.75rem;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+}
+
+.footerLink {
+  color: var(--color-text-secondary);
+  font-size: 13px;
+  text-decoration: none;
+  font-weight: 500;
+}
